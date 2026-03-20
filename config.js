@@ -11,47 +11,47 @@
 const CONFIG = {
 
   // ─── Personal Info ───────────────────────────────────────────
-  name: "Ruthran Raghavan",
-  title: "Chief AI Scientist",
-  tagline: "Designing and deploying enterprise-grade AI systems that deliver measurable ROI.",
-  roles: ["Chief AI Scientist", "AI Automation Expert", "Multi-Agent Orchestrator", "Corporate Trainer"],
+  name: "Het Patel",
+  title: "AI & Data Science Engineer",
+  tagline: "Engineering intelligent systems and delivering real-world impact through AI and data.",
+  roles: ["AI Engineer", "Data Science Expert", "Machine Learning Developer", "Agentic AI Enthusiast"],
 
   about: {
     description: [
-      "I'm a Chief AI Scientist with 10+ years of experience designing, developing, and deploying enterprise-grade AI systems, specializing in LLM-powered applications and multi-agent orchestration.",
-      "Expert in building advanced RAG pipelines and complex automation workflows using LangChain and LangGraph to bridge the gap between cutting-edge AI research and real-world scalability.",
-      "A leading corporate trainer who has delivered 10,000+ hours of AI training to over 5,000 learners worldwide, enabling organizations to achieve 10x productivity improvements."
+      "I am an engineer and an expert in AI and Data Science, focused on building intelligent, scalable, and impactful solutions.",
+      "I specialize in machine learning, data analysis, and modern AI systems, with strong hands-on experience in Python, statistics, and real-world problem solving.",
+      "My goal is to design and deploy smart AI-driven systems that solve complex problems and create meaningful value in the real world."
     ],
     resumeUrl: "docs/resume.pdf",
-    avatarUrl: "assets/images/profile.jpeg"  // Leave empty to use generated initials avatar
+    avatarUrl: ""
   },
 
   // ─── Social Links ───────────────────────────────────────────
   social: {
-    github: "https://github.com/hereandnowai",
-    linkedin: "https://linkedin.com/in/ruthranraghavan",
-    twitter: "https://twitter.com/hereandnowai",
-    email: "ruthran@hereandnow.co.in"
+    github: "https://github.com/",
+    linkedin: "https://linkedin.com/in/",
+    twitter: "",
+    email: ""
   },
 
   // ─── Skills ─────────────────────────────────────────────────
   skills: [
-    { name: "LLMs / GenAI (GPT-5, Gemini)", level: 98, icon: "🤖" },
-    { name: "LangChain / LangGraph",       level: 95, icon: "🦜" },
-    { name: "Python / AI-ML Stack",       level: 95, icon: "🐍" },
-    { name: "Multi-Agent Systems",        level: 92, icon: "🤝" },
-    { name: "PyTorch / TensorFlow",       level: 90, icon: "🔥" },
-    { name: "RAG / Elasticsearch",        level: 90, icon: "📚" },
-    { name: "MCP Servers / Automation",   level: 88, icon: "⚙️" },
-    { name: "Docker / Kubernetes / Azure",level: 85, icon: "🐳" },
+    { name: "Python",                     level: 90, icon: "🐍" },
+    { name: "Data Science",               level: 90, icon: "📊" },
+    { name: "Machine Learning",           level: 85, icon: "🤖" },
+    { name: "Statistics & Probability",  level: 85, icon: "📈" },
+    { name: "SQL",                        level: 85, icon: "🗄️" },
+    { name: "Agentic AI / LLMs",         level: 80, icon: "🧠" },
+    { name: "Data Visualization",         level: 80, icon: "📉" },
+    { name: "Web Development",            level: 70, icon: "🌐" }
   ],
 
   // ─── Projects ───────────────────────────────────────────────
   projects: [
     {
-      title: "Probot AI Professor",
-      description: "A multimodal AI professor capable of natural conversation, adaptive curriculum delivery, and speech synthesis for personalized learning.",
-      tech: ["Generative AI", "Speech Synthesis", "LLMs", "Python"],
+      title: "AI-Based Student Analyzer",
+      description: "An intelligent system that analyzes student performance using machine learning and statistical insights.",
+      tech: ["Python", "Pandas", "Machine Learning"],
       liveUrl: "#",
       githubUrl: "#",
       image: "",
@@ -59,19 +59,9 @@ const CONFIG = {
       category: "ai"
     },
     {
-      title: "Enterprise Multi-Agent Orchestrator",
-      description: "A complex multi-agent system built with LangGraph for autonomous enterprise operations, streamlining high-complexity workflows.",
-      tech: ["LangGraph", "LangChain", "OpenAI", "Python"],
-      liveUrl: "#",
-      githubUrl: "#",
-      image: "",
-      featured: true,
-      category: "automation"
-    },
-    {
-      title: "Advanced RAG Pipelines",
-      description: "Large-scale Retrieval-Augmented Generation systems integrated with Elasticsearch and Haystack, boosting search accuracy by over 40%.",
-      tech: ["Elasticsearch", "Haystack", "RAG", "LLMs"],
+      title: "AI Chatbot System",
+      description: "A conversational AI system built using LLMs to provide intelligent responses and automate interactions.",
+      tech: ["Python", "LLMs", "APIs"],
       liveUrl: "#",
       githubUrl: "#",
       image: "",
@@ -79,84 +69,59 @@ const CONFIG = {
       category: "ai"
     },
     {
-      title: "MCP Automation Infrastructure",
-      description: "Developed robust Model Context Protocol (MCP) servers and clients for seamless communication between AI agents and external tools.",
-      tech: ["MCP", "TypeScript", "Node.js", "AI Agents"],
+      title: "Data Insights Dashboard",
+      description: "A data-driven dashboard that extracts meaningful insights using SQL and visualization tools.",
+      tech: ["SQL", "Data Visualization"],
       liveUrl: "#",
       githubUrl: "#",
       image: "",
       featured: false,
-      category: "automation"
+      category: "data"
     },
     {
-      title: "Predictive Maintenance AI",
-      description: "Predictive maintenance agents for industrial deployments that increased equipment uptime by 20% using real-time sensor data.",
-      tech: ["Python", "TensorFlow", "IoT", "Scikit-Learn"],
+      title: "Portfolio Website",
+      description: "A modern personal portfolio showcasing projects, skills, and expertise in AI and Data Science.",
+      tech: ["HTML", "CSS", "JavaScript"],
       liveUrl: "#",
       githubUrl: "#",
       image: "",
       featured: false,
-      category: "industrial"
-    },
-    {
-      title: "AI Language Assessment Engine",
-      description: "An NLP-powered language evaluation system using CNNs and RNNs, improving assessment accuracy by 30% over manual methods.",
-      tech: ["NLP", "CNNs", "RNNs", "Python"],
-      liveUrl: "#",
-      githubUrl: "#",
-      image: "",
-      featured: false,
-      category: "ai"
+      category: "web"
     }
   ],
 
   // ─── Experience / Timeline ──────────────────────────────────
   experience: [
     {
-      role: "Chief AI Scientist",
-      company: "Here And Now AI",
-      period: "2018 — Present",
-      description: "Leading the development of enterprise-grade AI automation frameworks and multi-agent systems. Delivered 180+ AI agents across finance, healthcare, and manufacturing sectors.",
-      tech: ["LangGraph", "LangChain", "OpenAI", "Python", "Azure"]
+      role: "AI & Data Science Engineer",
+      company: "IIT Gandhinagar",
+      period: "2024 — Present",
+      description: "Applying advanced expertise in AI, machine learning, and data science through real-world projects and engineering solutions.",
+      tech: ["Python", "Machine Learning", "Statistics", "SQL"]
     },
     {
-      role: "Data Scientist",
-      company: "HERE AND NOW – The Language Institute",
-      period: "2011 — 2023",
-      description: "Architected predictive modeling systems for personalized education. Built AI-powered language assessment engines reducing manual processing time by 40%.",
-      tech: ["Python", "TensorFlow", "Scikit-Learn", "SVM", "NLP"]
-    },
-    {
-      role: "M.Sc. Statistics & Psychology",
-      company: "Madras University",
-      period: "2010 — 2012",
-      description: "Specialized in advanced research and modeling, bridging cognitive neuroscience with AI architecture for human-like interaction design.",
-      tech: ["Statistical Modeling", "Cognitive Science", "Predictive Analytics"]
+      role: "AI & Data Science Practitioner",
+      company: "Independent",
+      period: "2023 — Present",
+      description: "Building AI systems, solving data-driven problems, and continuously advancing skills in modern AI technologies.",
+      tech: ["Python", "Pandas", "LLMs", "Data Science"]
     }
   ],
 
   // ─── Theme Configuration ────────────────────────────────────
   theme: {
-    // Primary accent color (buttons, links, highlights)
     primaryColor: "#6366F1",
-    // Secondary accent for gradients
     secondaryColor: "#8B5CF6",
-    // Accent for special highlights
     accentColor: "#EC4899",
-    // Background colors
     bgPrimary: "#0B0D17",
     bgSecondary: "#111427",
     bgCard: "rgba(17, 20, 39, 0.7)",
-    // Text colors
     textPrimary: "#E2E8F0",
     textSecondary: "#94A3B8",
     textMuted: "#475569",
-    // Glass effect
     glassBg: "rgba(255, 255, 255, 0.03)",
     glassBorder: "rgba(255, 255, 255, 0.08)",
-    // Border radius
     borderRadius: "16px",
-    // Font
     fontFamily: "'Inter', sans-serif"
   },
 
@@ -175,7 +140,6 @@ const CONFIG = {
     enablePreloader: true,
     enableSoundEffects: false,
     particleCount: 50,
-    animationSpeed: 1,    // 0.5 = slow, 1 = normal, 2 = fast
+    animationSpeed: 1,
   }
 };
-
